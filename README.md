@@ -1,5 +1,7 @@
 # Customer Churn Prediction System
 
+[![AI models](https://www.versyka.com/api/badge/Karthik0809/churn-prediction)](https://www.versyka.com/model-retirements#badge)
+
 End-to-end churn project that predicts at-risk customers, explains drivers, and supports retention decisions with business-ready outputs.
 
 ## Project Preview
